@@ -41,7 +41,7 @@ dependencyResolutionManagement {
 В `build.gradle` (или `build.gradle.kts`) вашего модуля:
 ```groovy
 dependencies {
-    implementation 'com.github.DevelopMastr:ColorPickerPreference:2.0.0'
+    implementation 'com.github.DevelopMastr:ColorPickerPreference:2.0.1'
 }
 ```
 
