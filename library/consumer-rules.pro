@@ -1,0 +1,2 @@
+-keep class com.dm.ColorPickerPreference.PickerSquare { public <init>(...); }
+-keep class com.dm.ColorPickerPreference.widget.** { public <init>(...); }
