@@ -6,8 +6,7 @@
 
 `ColorPickerPreference` is a lightweight AndroidX library for picking colors via a dialog or directly inside a `PreferenceScreen`.
 
-![Preview](./screenshot.png)
-![Preview](./screenshot_alpha.png)
+![Preview](./screenshot.png) ![Preview](./screenshot_alpha.png)
 
 ## Setup
 
