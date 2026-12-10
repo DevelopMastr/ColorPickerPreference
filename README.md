@@ -46,7 +46,7 @@ dependencies {
 }
 ```
 
-### Step 3. Usage
+## Usage
 
 ### Dialog (Java / Kotlin)
 Create a PickerDialog instance and call .show(). Pass true as the third parameter to enable alpha (transparency) support:
@@ -75,7 +75,7 @@ PickerDialog dialog = new PickerDialog(this, initialColor, true, new PickerDialo
 dialog.show();
 ```
 
-### Настройки (`Preference`)
+## Preference (`Preference`)
 Add the widget to your XML preferences screen:
 ```xml
 <com.dm.ColorPickerPreference.widget.PickerPreference
