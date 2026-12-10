@@ -46,7 +46,7 @@ dependencies {
 }
 ```
 
-## Step 3. Usage
+### Step 3. Usage
 
 ### Dialog (Java / Kotlin)
 Create a PickerDialog instance and call .show(). Pass true as the third parameter to enable alpha (transparency) support:
