@@ -4,13 +4,14 @@
 
 [![](https://jitpack.io/v/DevelopMastr/ColorPickerPreference.svg)](https://jitpack.io/#DevelopMastr/ColorPickerPreference)
 
-`ColorPickerPreference` — это легкая библиотека AndroidX для выбора цвета через диалоговое окно или напрямую в `PreferenceScreen`.
+`ColorPickerPreference` is a lightweight AndroidX library for picking colors via a dialog or directly inside a `PreferenceScreen`.
 
-## Подключение
+![Preview](./screenshot.png)
 
-### Шаг 1. Добавьте репозиторий JitPack
+## Setup
 
-В файл `settings.gradle` или `settings.gradle.kts`:
+### Step 1. Add the JitPack repository
+Add JitPack to your `settings.gradle` or `settings.gradle.kts` file (keep your existing repository blocks unchanged).
 
 **Kotlin DSL (`settings.gradle.kts`):**
 ```kotlin
@@ -36,19 +37,19 @@ dependencyResolutionManagement {
 }
 ```
 
-### Шаг 2. Добавьте зависимость
+### Step 2. Add the dependency
 
-В `build.gradle` (или `build.gradle.kts`) вашего модуля:
+In your module's `build.gradle` (или `build.gradle.kts`)
 ```groovy
 dependencies {
     implementation 'com.github.DevelopMastr:ColorPickerPreference:2.0.1'
 }
 ```
 
-## Использование
+## Step 3. Usage
 
-### Диалоговое окно (Java / Kotlin)
-Создайте `PickerDialog` и вызовите `.show()`. Для включения прозрачности (alpha) передайте `true` третьим параметром:
+### Dialog (Java / Kotlin)
+Create a PickerDialog instance and call .show(). Pass true as the third parameter to enable alpha (transparency) support:
 
 **kotlin:**
 ```kotlin
@@ -63,19 +64,19 @@ PickerDialog(this, initialColor, true, object : PickerDialog.OnColorPickerListen
 PickerDialog dialog = new PickerDialog(this, initialColor, true, new PickerDialog.OnColorPickerListener() {
     @Override
     public void onOk(PickerDialog dialog, int color) {
-        // color — выбранный пользователем цвет
+        // selected color
     }
 
     @Override
     public void onCancel(PickerDialog dialog) {
-        // нажата кнопка отмена
+        // canceled
     }
 });
 dialog.show();
 ```
 
 ### Настройки (`Preference`)
-Добавьте виджет в ваш XML-файл настроек:
+Add the widget to your XML preferences screen:
 ```xml
 <com.dm.ColorPickerPreference.widget.PickerPreference
     android:key="your_preference_key"
